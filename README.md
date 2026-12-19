@@ -10,6 +10,10 @@ python guard.py watch --ai --auto-block   # 常驻：新连接出现就复检，
 python guard.py serve         # 本地网页面板 http://127.0.0.1:8787
 ```
 
+## 视频（英文）
+
+38 秒英文宣传片，已公开发布在 YouTube：https://youtu.be/KEgPUskyNaU
+
 ## 它做什么
 
 | 能力 | 实现 |
