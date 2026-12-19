@@ -1,0 +1,21 @@
+[Unit]
+Description=AIGuard360 web console (local AI firewall)
+After=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/AIGuard360
+Environment=AIGUARD_AI=ollama
+Environment=AIGUARD_BASE=http://127.0.0.1:11434
+Environment=AIGUARD_MODEL=devagent-teacher:latest
+ExecStart=/usr/bin/python3 /opt/AIGuard360/guard.py serve --host 127.0.0.1 --port 8787
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target
